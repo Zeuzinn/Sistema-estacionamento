@@ -35,8 +35,7 @@ build/
 # Pasta de dados
 data/                  
 
-# Ignorar imagens
-image.png              
+# Ignorar imagens             
 *.jpg
 *.jpeg
 
