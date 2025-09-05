@@ -1,0 +1,55 @@
+# Arquivos e pastas específicas de IDEs e editores de código
+.vscode/ 
+.idea/  
+
+# Arquivos de ambiente virtual Python
+venv/  
+.env   
+# Arquivos de log
+*.log  
+
+# Arquivos temporários do sistema operacional
+.DS_Store
+Thumbs.db
+
+# Arquivos específicos de compilação
+*.pyc
+*.pyo
+__pycache__/
+
+# Arquivos temporários de backup
+*~
+*.swp
+*.swo
+
+# Arquivos de configuração de pacotes
+*.yarn.lock
+package-lock.json       
+
+# Arquivos do Jupyter Notebook
+.ipynb_checkpoints/    
+
+# Pastas de saída de compilação
+dist/
+build/
+# Pasta de dados
+data/                  
+
+# Ignorar imagens
+image.png              
+*.jpg
+*.jpeg
+
+# Arquivos de configuração de sistema
+*.sublime-project
+*.sublime-workspace
+
+# Outros arquivos específicos de OS (em alguns casos)
+.vscode/
+.vs/
+.idea/
+
+# Ignorar arquivos temporários criados pelo sistema operacional
+*.swp
+*.bak
+*.tmp
